@@ -90,6 +90,9 @@ content:
     - name: description
       label: Description
       type: text
+  - name: resumeSummary
+    label: Resume summary
+    type: text
   - name: about
     label: About
     type: text
