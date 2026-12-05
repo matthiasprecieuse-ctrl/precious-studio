@@ -1,7 +1,0 @@
-# Precious Studio
-
-Open index.html directly to preview with bundled content.js. Standalone HTML is delivered separately. For GitHub/Netlify upload all files (including hidden .pages.yml) at repository root; no build command, publish directory `.`. Hosted pages read content.json, so editing that file updates the deployed site. Offline project preview uses content.js as a fallback; after changing JSON, regenerate it with `window.PORTFOLIO_CONTENT = ` followed by the JSON and a semicolon. The standalone preview embeds content and assets and is a snapshot, not the CMS editing source.
-
-Pages: index.html, work.html, about.html, journal.html. Navigation uses hash routes within each page so offline browsing and browser history work. Project links, photos, media, descriptions, contact, service categories and journal entries are editable in content.json. Add images or MP4 files to assets and use relative paths, e.g. assets/my-video.mp4. Photos currently show a generated demonstration model, not Precious. Project media slots show designed title covers rather than invented work samples. Add actual project evidence and contact links before publishing.
-
-The .pages.yml is a starter Pages CMS configuration for the GitHub repo. Verify its schema and media upload behavior in your Pages CMS account. Use content.json as the source of truth. Fonts use Google Fonts if online, with system fallbacks offline.
